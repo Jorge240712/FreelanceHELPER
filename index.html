@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelance Helper | Smart Quoter</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="aura-bg"></div>
+
+    <nav class="navbar">
+        <div class="logo">FREELANCE<span>HELPER</span></div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h1 class="title">Cotiza con <br><span class="text-gradient">Inteligencia.</span></h1>
+            <p class="subtitle">La herramienta definitiva para que los diseñadores valoren su trabajo.</p>
+        </section>
+
+        <section class="calculator-section">
+            <div class="glass-card">
+                <div class="form-grid">
+                    <div class="input-box">
+                        <label>Horas Estimadas</label>
+                        <input type="number" id="horas" placeholder="0">
+                    </div>
+                    <div class="input-box">
+                        <label>Precio por Hora</label>
+                        <input type="number" id="precio" placeholder="0.00">
+                    </div>
+                    <div class="input-box">
+                        <label>Urgencia</label>
+                        <select id="urgencia">
+                            <option value="0">Normal</option>
+                            <option value="0.10">Urgente (+10%)</option>
+                            <option value="0.25">Express (+25%)</option>
+                        </select>
+                    </div>
+                    <div class="input-box">
+                        <label>Moneda</label>
+                        <select id="moneda">
+                            <option value="ARS">ARS - Pesos Argentinos</option>
+                            <option value="USD">USD - Dólares</option>
+                            <option value="COP">COP - Pesos Colombianos</option>
+                            <option value="EUR">EUR - Euros</option>
+                        </select>
+                    </div>
+                </div>
+                <button id="calcular" class="btn-main">Generar Presupuesto</button>
+            </div>
+        </section>
+
+        <section class="results-section" id="resultados">
+            <div class="results-grid">
+                <div class="res-card">
+                    <span>Costo Base</span>
+                    <h3 id="base">—</h3>
+                </div>
+                <div class="res-card">
+                    <span>Plus Urgencia</span>
+                    <h3 id="recargo">—</h3>
+                </div>
+                <div class="res-card">
+                    <span>IVA (19%)</span>
+                    <h3 id="iva">—</h3>
+                </div>
+                <div class="res-card highlight">
+                    <div class="res-content">
+                        <span>Total Final</span>
+                        <h1 id="total">$ 0.00</h1>
+                        <div class="profit">Ganancia Neta: <span id="ganancia">—</span></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="actions">
+                <button id="exportar" class="btn-secondary">Copiar Resumen</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
